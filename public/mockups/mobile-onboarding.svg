@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <rect width="800" height="1000" fill="#F1F5F9"/>
+  <!-- Phone Frame -->
+  <rect x="200" y="40" width="400" height="920" rx="44" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="6"/>
+  <!-- Status bar -->
+  <text x="242" y="82" fill="#0F172A" font-family="system-ui, sans-serif" font-size="13" font-weight="600">9:41</text>
+  <rect x="518" y="70" width="28" height="13" rx="3" stroke="#0F172A" stroke-width="1.5"/>
+  <rect x="521" y="73" width="20" height="7" rx="1.5" fill="#0F172A"/>
+
+  <!-- Top Skip link (too faint) -->
+  <text x="530" y="132" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">Skip</text>
+
+  <!-- App Icon + Welcome -->
+  <rect x="236" y="176" width="52" height="52" rx="14" fill="#2563EB"/>
+  <text x="236" y="268" fill="#0F172A" font-family="system-ui, sans-serif" font-size="26" font-weight="700">Create your account</text>
+  <text x="236" y="298" fill="#64748B" font-family="system-ui, sans-serif" font-size="14">Start tracking your daily habits in seconds.</text>
+
+  <!-- Form Inputs -->
+  <text x="236" y="352" fill="#334155" font-family="system-ui, sans-serif" font-size="12" font-weight="500">Full Name</text>
+  <rect x="236" y="362" width="328" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="252" y="389" fill="#0F172A" font-family="system-ui, sans-serif" font-size="14">Maya Lin</text>
+
+  <text x="236" y="434" fill="#334155" font-family="system-ui, sans-serif" font-size="12" font-weight="500">Work Email</text>
+  <rect x="236" y="444" width="328" height="44" rx="8" fill="#FEF2F2" stroke="#EF4444"/>
+  <text x="252" y="471" fill="#0F172A" font-family="system-ui, sans-serif" font-size="14">maya@</text>
+  <text x="236" y="505" fill="#EF4444" font-family="system-ui, sans-serif" font-size="11">Invalid input</text>
+
+  <text x="236" y="544" fill="#334155" font-family="system-ui, sans-serif" font-size="12" font-weight="500">Password</text>
+  <rect x="236" y="554" width="328" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="252" y="581" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="14">••••••••</text>
+
+  <!-- Tiny Touch Target Checkbox -->
+  <rect x="236" y="622" width="12" height="12" rx="2" stroke="#94A3B8"/>
+  <text x="256" y="632" fill="#64748B" font-family="system-ui, sans-serif" font-size="11">I agree to the Terms and Privacy Policy</text>
+
+  <!-- Primary CTA -->
+  <rect x="236" y="680" width="328" height="48" rx="10" fill="#2563EB"/>
+  <text x="358" y="709" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Continue</text>
+
+  <!-- Secondary Google Button -->
+  <rect x="236" y="744" width="328" height="48" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="328" y="773" fill="#0F172A" font-family="system-ui, sans-serif" font-size="14" font-weight="500">Continue with Google</text>
+
+  <text x="308" y="844" fill="#64748B" font-family="system-ui, sans-serif" font-size="13">Already have an account? Sign in</text>
+</svg>
